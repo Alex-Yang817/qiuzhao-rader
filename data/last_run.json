@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T14:00:06+00:00",
+ "ran_at": "2026-12-26T13:25:29+00:00",
  "new_count": 0,
  "total_items": 86,
  "campus_items": 83,
@@ -11,11 +11,9 @@
   },
   {
    "name": "上海市国资委官网·国企招聘栏目",
-   "ok": false,
-   "got": 0
+   "ok": true,
+   "got": 15
   }
  ],
- "errors": [
-  "抓取失败 上海市国资委官网·国企招聘栏目: <urlopen error [Errno 101] Network is unreachable>"
- ]
+ "errors": []
 }
